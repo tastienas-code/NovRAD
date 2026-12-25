@@ -1,0 +1,9 @@
+[package]
+name = "studio-bench"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+studio-execution = { path = "../studio-execution" }
+rowan = "0.16"

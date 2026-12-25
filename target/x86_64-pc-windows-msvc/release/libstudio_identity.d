@@ -1,0 +1,1 @@
+C:\Users\testi\Documents\Default\ Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\libstudio_identity.rlib: C:\Users\testi\Documents\Default\ Project\OpenOmniStudio\crates\studio-identity\src\lib.rs

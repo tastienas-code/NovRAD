@@ -1,0 +1,10 @@
+[package]
+name = "studio-transaction"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+rowan = "0.16"
+serde = { version = "1.0", features = ["derive"] }
+studio-identity = { path = "../studio-identity" }

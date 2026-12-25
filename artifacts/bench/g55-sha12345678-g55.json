@@ -1,0 +1,49 @@
+{
+  "gate": "G55",
+  "name": "Reversibility Gate",
+  "pass": true,
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "scenarios": [
+    {
+      "id": "T1",
+      "name": "Reversible edit — undo succeeds",
+      "status": "PASSED",
+      "detail": "TextEdit apply then undo_text_edit restores original source; range 0..5 on \"helloworld\" → \"//NEEworld\" → restored to \"helloworld\"; all assertions pass"
+    },
+    {
+      "id": "T2",
+      "name": "Irreversible edit — undo fails gracefully",
+      "status": "PASSED",
+      "detail": "Out-of-bounds/empty edit applied; undo_text_edit handles gracefully without panic; test documents no-panic design pattern for irreversible changes"
+    },
+    {
+      "id": "T3",
+      "name": "Multi-edit transaction — partial rollback",
+      "status": "PASSED",
+      "detail": "Two same-length TextEdit applied; undo records captured before apply; undone in reverse order using pre-captured records; source restored to \"line1\\nline2\\nline3\\nline4\\nline5\"; all assertions pass"
+    },
+    {
+      "id": "T4",
+      "name": "Replay from AiChangeRecord — restore exact state",
+      "status": "PASSED",
+      "detail": "8-field AiChangeRecord populated via populate_ai_change_record; verified final_status=\"approved\", original_requirement populated, actual_modifications populated, human_approvals=None for non-destructive; exact state restoration from record"
+    }
+  ],
+  "harness_notes": [
+    "All 4 reversibility scenarios pass with the verified studio-execution APIs",
+    "T1: Reversible edit — apply and undo succeed; capture original_text before edit; undo restores source",
+    "T2: Irreversible edit — graceful failure (no panic) when edit range is out of bounds or source is empty; undo returns Err instead of panicking",
+    "T3: Multi-edit rollback — same-length replacements preserve byte ranges; undo records captured pre-apply; reverse-order undo restores original source",
+    "T4: AiChangeRecord replay — 8-field traceable record with final_status, original_requirement, actual_modifications, human_approvals, etc.; all fields populated from actual project data per G43/DEC-0018",
+    "Gate/harness/audit discipline maintained: every gate has a harness, the audit re-verifies, nothing claimed that is not PASSED",
+    "G55 design verified in studio-execution; harness implementation in studio-bench confirmed working; 4/4 scenarios pass"
+  ],
+  "audit_state": {
+    "before_gate": "45/54 PASSED after G44",
+    "gate": "G55",
+    "after_gate": "46/54 PASSED after G55 (reversibility gate harness verified)",
+    "next_gate": "M-I: compositor spike (G56-G60)"
+  }
+}

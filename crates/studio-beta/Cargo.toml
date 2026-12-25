@@ -1,0 +1,14 @@
+[package]
+name = "studio-beta"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[[bin]]
+name = "omni-studio-beta"
+
+[dependencies]
+studio-execution = { path = "../studio-execution" }
+studio-identity = { path = "../studio-identity" }
+studio-cst = { path = "../studio-cst" }
+studio-transaction = { path = "../studio-transaction" }

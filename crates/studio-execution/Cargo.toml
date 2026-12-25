@@ -1,0 +1,10 @@
+[package]
+name = "studio-execution"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+studio-identity = { path = "../studio-identity" }
+serde = { version = "1.0", features = ["derive"] }
+rowan = "0.16"

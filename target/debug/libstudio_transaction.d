@@ -1,0 +1,1 @@
+C:\Users\testi\Documents\Default\ Project\OpenOmniStudio\target\debug\libstudio_transaction.rlib: C:\Users\testi\Documents\Default\ Project\OpenOmniStudio\crates\studio-identity\src\lib.rs C:\Users\testi\Documents\Default\ Project\OpenOmniStudio\crates\studio-transaction\src\lib.rs

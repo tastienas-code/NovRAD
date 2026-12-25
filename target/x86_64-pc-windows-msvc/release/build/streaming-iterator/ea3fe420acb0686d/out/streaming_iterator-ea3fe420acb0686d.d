@@ -1,0 +1,9 @@
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\streaming-iterator/ea3fe420acb0686d\out\streaming_iterator-ea3fe420acb0686d.d: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\slice.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\sources.rs
+
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\streaming-iterator/ea3fe420acb0686d\out\libstreaming_iterator-ea3fe420acb0686d.rlib: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\slice.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\sources.rs
+
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\streaming-iterator/ea3fe420acb0686d\out\libstreaming_iterator-ea3fe420acb0686d.rmeta: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\slice.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\sources.rs
+
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\lib.rs:
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\slice.rs:
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\streaming-iterator-0.1.9\src\sources.rs:

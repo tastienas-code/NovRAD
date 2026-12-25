@@ -1,0 +1,10 @@
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\text-size/2a66337b86936a48\out\text_size-2a66337b86936a48.d: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\range.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\size.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\traits.rs
+
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\text-size/2a66337b86936a48\out\libtext_size-2a66337b86936a48.rlib: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\range.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\size.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\traits.rs
+
+C:\Users\testi\Documents\Default Project\OpenOmniStudio\target\x86_64-pc-windows-msvc\release\build\text-size/2a66337b86936a48\out\libtext_size-2a66337b86936a48.rmeta: C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\lib.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\range.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\size.rs C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\traits.rs
+
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\lib.rs:
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\range.rs:
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\size.rs:
+C:\Users\testi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\text-size-1.1.1\src\traits.rs:
